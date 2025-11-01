@@ -52,13 +52,15 @@
   background-color: rgb(51, 46, 46);
   margin-top: 20px;
   width: 700px;
-  height: 80px;
+  min-height: 80px;
   border: 1px solid white;
   display: flex;
   justify-content: space-between;
   padding: 15px;
   align-items: center;
   border-radius: 10px;
+  gap: 15px;
+  text-align: center;
 }
 
 .task-2{
@@ -91,6 +93,7 @@
 .text-p{
   color: white;
   font-size: 1.6rem;
+  width: 70%;
 }
 
 .checkbox{
