@@ -1,0 +1,150 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#parinte{
+  width: 100%;
+  min-height: 100vh;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgb(27, 27, 93);
+  flex-direction: column;
+}
+
+.text{
+  margin-top: 100px;
+  width: 400px;
+  height: 50px;
+  padding: 20px;
+  border-radius: 7px;
+  border: none;
+  font-size: 1.3rem;
+}
+
+.adauga-btn{
+  margin-top: 100px;
+  width: 100px;
+  height: 50px;
+  border: none;
+  border-radius: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;  
+}
+
+.adauga-btn:hover{
+  background-color: rgb(33, 197, 25);
+  color: white;
+}
+
+
+.adauga-btn:active{
+  scale: 0.8;
+  background-color: hsl(117, 77%, 34%);
+}
+
+.task{
+  background-color: rgb(51, 46, 46);
+  margin-top: 20px;
+  width: 700px;
+  height: 80px;
+  border: 1px solid white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.task-2{
+  display: flex;
+  justify-content: center;
+}
+
+.adauga{
+  display: flex;
+  gap: 10px;
+}
+
+.delete{
+  width: 40px;
+  height: 40px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.bifat{
+  background-color: gray;
+  text-decoration: line-through;
+  color: black;
+}
+
+.delete:hover{
+  fill: red;
+}
+
+.text-p{
+  color: white;
+  font-size: 1.6rem;
+}
+
+.checkbox{
+  width: 30px;
+  height: 25px;
+  cursor: pointer;
+}
+
+@media(max-width: 720px){
+  .task-2{
+    width: 500px;
+  }
+  .text{
+    width: 350px;
+  }
+  .task{
+    width: 500px;
+  }
+}
+
+@media(max-width: 542px){
+  .tesk-2{
+    width: 400px;
+  }
+  .text{
+    width: 250px;
+  }
+  .task{
+    width: 400px;
+  }
+}
+
+@media(max-width: 446px){
+  .task-2{
+    width: 350px;
+  }
+  .text{
+    width: 180px;
+    font-size: 1rem;
+  }
+  .task{
+    width: 350px;
+  }
+}
+
+@media(max-width: 369px){
+  .task-2{
+    width: 250px;
+  }
+  .text{
+    width: 140px;
+    font-size: 0.9rem;
+  }
+  .task{
+    width: 250px;
+  }
+}
